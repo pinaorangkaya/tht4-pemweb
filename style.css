@@ -1,0 +1,192 @@
+a{
+    text-decoration:none;
+    color: rgb(41, 41, 41);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+}
+
+a:visited{
+    color: rgb(41, 41, 41);
+}
+
+a:hover{
+    color: rgb(145, 93, 212);
+}
+
+nav{
+    padding: 13px;
+}
+
+#navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    z-index: 1000;
+}
+
+header h1{
+    font-family: serif;
+    font-size: 130px;
+    font-weight:100;    
+    margin-top: 155px;
+    margin-bottom: 150px;
+    margin-left: 290px;
+}
+
+body{
+    background-image: url(main.png);
+    background-size: 1230px;
+    background-repeat: no-repeat;
+}
+
+header::first-letter{
+    font-size: 230px;
+    font-family: vivaldi;
+}
+
+#about{
+    font-family: serif;
+    font-size: 50px;
+    padding-left: 80px;
+}
+
+#about::first-letter{
+    font-family: vivaldi;
+    font-size: 100px;
+}
+
+main table{
+    margin: 100px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.profile{
+    padding-left: 80px;
+    font-size: large;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li::before {
+  content: "⋆";
+  color: rgb(140, 111, 179);
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.experience{
+    padding-left: 80px;
+}
+
+.experience-title{
+    font-family: serif;
+    font-size: 65px;
+    padding-left: 70px;
+}
+
+.experience-title::first-letter{
+    font-family: vivaldi;
+    font-size: 100px;
+}
+
+#experience{
+    background-image: url(bg2.png);
+    background-repeat: no-repeat;
+    background-size: 1250px;
+}
+
+#project{
+    background-image: url(bg6.png);
+    background-repeat: no-repeat;
+    background-size: 1300px;
+    margin: 0px;
+}
+
+.project{
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.project-title{
+    font-family:serif;
+    font-size: 90px;
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding-top: 100px;
+    margin-left: 390px;
+}
+
+.project-title::first-letter{
+    font-family: vivaldi;
+    font-size: 180px;
+}
+
+
+.hp {
+    box-shadow: 0px 0px 0px rgba(0,0,0,0.3);
+    margin-left: 60px;
+}
+
+.bento{
+    border-radius: 10px;
+    margin: 15px;
+    box-shadow: 5px 8px 12px rgba(0,0,0,0.3), -2px -2px 8px rgba(0,0,0,0.3);
+    border: 1px solid rgb(213, 213, 213);
+}
+
+.ig{
+    margin: 0px;
+    width: 1000px;
+    padding: 35px;
+}
+
+.procreate{
+    margin-top: 0;
+}
+
+.proc1{
+    margin: 50px;
+    box-shadow: 5px 8px 8px rgba(0,0,0,0.3), -2px -2px 8px rgba(0,0,0,0.3); 
+}
+
+.proc2{
+    margin: 50px;
+}
+
+.contact{
+    width: 30px;
+    padding: 10px;
+    margin-right: 10px;
+}
+
+#footer{
+    font-family: serif;
+    background-image: url(bg7.png);
+    background-repeat: no-repeat;
+    background-size: 1300px;
+}
+
+
+.footer-title{
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    margin-left: 100px;
+    margin-bottom: -90px;
+}
+
+.footer-title::first-letter{
+    font-family: vivaldi;
+    font-size: 100px;
+}
+
+.copyright{
+    background-color: rgb(96, 82, 135);
+    color: white;
+    padding: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
